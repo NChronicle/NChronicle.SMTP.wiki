@@ -1,0 +1,40 @@
+# SmtpChronicleLibraryConfiguration.WithWarningMailPriority Method 
+ 
+
+Mark all emails for Warning level records with the specified *priority*. The default is <a href="http://msdn2.microsoft.com/en-us/library/ms223213" target="_blank">Normal</a>.
+
+**Namespace:**&nbsp;[NChronicle.SMTP.Configuration](N_NChronicle_SMTP_Configuration)<br />**Assembly:**&nbsp;NChronicle.SMTP (in NChronicle.SMTP.dll) Version: 1.0.0.0 (1.0.0.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public void WithWarningMailPriority(
+	MailPriority priority
+)
+```
+
+**VB**<br />
+``` VB
+Public Sub WithWarningMailPriority ( 
+	priority As MailPriority
+)
+```
+
+**F#**<br />
+``` F#
+member WithWarningMailPriority : 
+        priority : MailPriority -> unit 
+
+```
+
+<br />
+
+#### Parameters
+&nbsp;<dl><dt>priority</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/ms223213" target="_blank">System.Net.Mail.MailPriority</a><br /><a href="http://msdn2.microsoft.com/en-us/library/ms223213" target="_blank">MailPriority</a> to mark to email as.</dd></dl>
+
+## See Also
+
+
+#### Reference
+[SmtpChronicleLibraryConfiguration Class](T_NChronicle_SMTP_Configuration_SmtpChronicleLibraryConfiguration)<br />[NChronicle.SMTP.Configuration Namespace](N_NChronicle_SMTP_Configuration)<br />
